@@ -56,10 +56,35 @@ export const ImageContainer = styled.div`
 `;
 export const ParallaxImages = styled.div`
   position: relative;
-  max-width: 53.7rem;
+  width: 100%;
+  max-width: 70rem;
   margin: 3rem auto 0;
+  overflow: hidden;
+
+  .parallax {
+    overflow: hidden;
+  }
+
+  .scroller {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 0;
+  }
+
+  .scroller span {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    margin-right: 3rem;
+  }
 
   img {
+    display: block;
+    width: auto !important;
+    max-width: none !important;
+    height: clamp(3.25rem, 7vw, 5rem) !important;
+    object-fit: contain;
     transition:
       filter 0.4s ease,
       opacity 0.4s ease;
@@ -67,7 +92,7 @@ export const ParallaxImages = styled.div`
 
   html[data-theme='light'] & img {
     filter: invert(1);
-    opacity: 0.5;
+    opacity: 0.72;
   }
 `;
 

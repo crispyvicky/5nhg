@@ -58,7 +58,14 @@ const Featured = () => {
         <h2>Connected across global healthcare markets</h2>
         <ParallaxImages>
           <ParallaxText baseVelocity={-4}>
-            <Image src={partners_image} alt="NHG Pharma partner network" />
+            <Image
+              src={partners_image}
+              alt="NHG Pharma partner network"
+              width={1720}
+              height={120}
+              sizes="1720px"
+              style={{ width: 'auto', maxWidth: 'none', height: 'clamp(3.25rem, 7vw, 5rem)' }}
+            />
           </ParallaxText>
         </ParallaxImages>
       </Inner>
