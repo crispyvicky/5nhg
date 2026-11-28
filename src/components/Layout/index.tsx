@@ -12,14 +12,15 @@ export type Theme = 'dark' | 'light';
 const Layout = ({ children }: { children: React.ReactNode }) => {
   const pathname = usePathname();
   const isHome = pathname === '/';
-  const [complete, setComplete] = useState(!isHome);
+  const isAdmin = pathname?.startsWith('/admin') || false;
+  const [complete, setComplete] = useState(!isHome || isAdmin);
   const [theme, setTheme] = useState<Theme>('dark');
 
   useEffect(() => {
-    if (!isHome) {
+    if (!isHome || isAdmin) {
       setComplete(true);
     }
-  }, [isHome]);
+  }, [isHome, isAdmin]);
 
   useEffect(() => {
     const savedTheme = localStorage.getItem('nhg-theme') as Theme | null;
@@ -39,6 +40,15 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
   const toggleTheme = () => {
     setTheme((current) => (current === 'dark' ? 'light' : 'dark'));
   };
+
+  if (isAdmin) {
+    return (
+      <StyledComponentsRegistry>
+        <GlobalStyles />
+        {children}
+      </StyledComponentsRegistry>
+    );
+  }
 
   return (
     <StyledComponentsRegistry>

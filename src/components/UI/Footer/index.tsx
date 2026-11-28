@@ -32,6 +32,7 @@ const explore = [
   { label: 'About NHG', href: '/about' },
   { label: 'Products', href: '/products' },
   { label: 'Capabilities', href: '/capabilities' },
+  { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/contact' },
 ];
 

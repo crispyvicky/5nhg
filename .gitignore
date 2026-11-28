@@ -25,7 +25,15 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
 .env*.local
+
+# local database + uploads
+/prisma/dev.db
+/prisma/dev.db-journal
+/public/uploads/blogs/*
+!/public/uploads/blogs/.gitkeep
+
 
 # vercel
 .vercel
