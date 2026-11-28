@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Molecule / sourcing network -->
+  <circle cx="100" cy="100" r="78" stroke="#2A2A2A" stroke-width="8"/>
+  <circle cx="100" cy="52" r="16" fill="#2A2A2A"/>
+  <circle cx="148" cy="124" r="16" fill="#2A2A2A"/>
+  <circle cx="52" cy="124" r="16" fill="#2A2A2A"/>
+  <circle cx="100" cy="100" r="12" fill="#2A2A2A"/>
+  <path d="M100 68V88" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M112 106L134 118" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M88 106L66 118" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="160" cy="56" r="10" fill="#2A2A2A"/>
+  <path d="M114 58L150 56" stroke="#2A2A2A" stroke-width="6" stroke-linecap="round"/>
+</svg>

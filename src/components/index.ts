@@ -1,0 +1,14 @@
+export { default as Header } from './UI/Header';
+export { default as GetStartedButton } from './Common/GetStartedButton';
+export { default as HeroSection } from './UI/HeroSection';
+export { default as Featured } from './UI/Featured';
+export { default as AimSection } from './UI/AimSection';
+export { default as SolutionsSection } from './UI/SolutionsSection';
+export { default as QualitySection } from './UI/QualitySection';
+export { default as WellnessSection } from './UI/WellnessSection';
+export { default as IntroSection } from './UI/IntroSection';
+export { default as GlobalReach } from './UI/GlobalReach';
+export { default as FAQ } from './UI/FAQ';
+export { default as Footer } from './UI/Footer';
+export { default as Preloader } from './UI/Preloader';
+export { default as MaskText } from './Common/MaskText';

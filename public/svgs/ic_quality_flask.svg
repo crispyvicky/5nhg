@@ -1,0 +1,11 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Flask / consistent delivery quality -->
+  <path d="M78 36H122" stroke="#2A2A2A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M88 36V78L58 138C54 146 60 156 70 156H130C140 156 146 146 142 138L112 78V36" stroke="#2A2A2A" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M70 118H130" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="96" cy="100" r="5" fill="#2A2A2A"/>
+  <circle cx="112" cy="132" r="5" fill="#2A2A2A"/>
+  <circle cx="84" cy="136" r="4" fill="#2A2A2A"/>
+  <path d="M148 52L164 68" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M164 52V68H148" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
