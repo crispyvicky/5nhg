@@ -20,9 +20,7 @@ All other images in `public/images` are original artwork made for this project.
 | `v1/capabilities-side.jpg` | 1757578097654-fdae0f7cf008 | [@video_production_sulyok](https://unsplash.com/@video_production_sulyok) |
 | `v1/contact-hero.jpg` | 1761115715567-4af4db5dae2a | [@xnmw](https://unsplash.com/@xnmw) |
 | `v2/about-hero.jpg` | 1579154204845-5d7f8d4dc785 | [@nci](https://unsplash.com/@nci) |
-| `v3/home-hero.jpg` | 1608899466500-0d83b26d1639 | [@marceloooo](https://unsplash.com/@marceloooo) |
 | `v3/home-network.jpg` | 1769837496184-32831581c55a | [@albertstoynov](https://unsplash.com/@albertstoynov) |
-| `v3/home-quality.jpg` | 1518152006812-edab29b069ac | [@cheaousa](https://unsplash.com/@cheaousa) |
 | `v3/home-people.jpg` | 1669707041081-dd4d51943041 | [@mycellhub](https://unsplash.com/@mycellhub) |
 | `v3/about-hero.jpg` | 1768128834406-f5b1b962af9d | [@toowaaw](https://unsplash.com/@toowaaw) |
 | `v3/about-story.jpg` | 1631203882303-30634a9528d6 | [@nci](https://unsplash.com/@nci) |
@@ -33,8 +31,3 @@ All other images in `public/images` are original artwork made for this project.
 | `v3/capabilities-hero.jpg` | 1513828418004-7aa1c7e5c824 | [@spacexuan](https://unsplash.com/@spacexuan) |
 | `v3/capabilities-side.jpg` | 1765218933298-dc55fdfb517a | [@b2btosee](https://unsplash.com/@b2btosee) |
 | `v3/contact-hero.jpg` | 1670689334799-cdc6777db8cc | [@mosdesign](https://unsplash.com/@mosdesign) |
-| `v5/home-hero.jpg` | 1614935151651-0bea6508db6b | [@jkoblitz](https://unsplash.com/@jkoblitz) |
-| `v5/about-hero.jpg` | 1558306226-8603b81a3d34 | [@saroyy](https://unsplash.com/@saroyy) |
-| `v5/products-hero.jpg` | 1655913198016-b7a20b9bdd48 | [@etactics](https://unsplash.com/@etactics) |
-| `v5/products-api.jpg` | 1613057217733-a5902c30dcea | [@tengyart](https://unsplash.com/@tengyart) |
-| `v5/contact-hero.jpg` | 1658849110893-841726ccd937 | [@thevoncomplex](https://unsplash.com/@thevoncomplex) |

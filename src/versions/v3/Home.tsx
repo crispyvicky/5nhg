@@ -294,9 +294,9 @@ function Portfolio() {
 }
 
 const SPOTS = [
-  { x: 38, y: 46 },
-  { x: 33, y: 58 },
-  { x: 64, y: 30 },
+  { x: 34, y: 46 },
+  { x: 52, y: 60 },
+  { x: 66, y: 38 },
 ];
 
 function Quality() {
@@ -373,7 +373,7 @@ function Quality() {
               ))}
             </div>
             <p className="cap">
-              FIG. 03 — QC microscopy bench · Step {step + 1} / {SPOTS.length}
+              FIG. 03 — Layered tablet, cut away · Step {step + 1} / {SPOTS.length}
             </p>
           </Panel>
         </Wrap>
