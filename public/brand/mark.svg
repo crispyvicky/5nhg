@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 622 615" role="img" aria-label="NHG Pharma">
+  <defs>
+    <linearGradient id="a" x1="248" y1="0" x2="40" y2="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EE4623"/><stop offset="1" stop-color="#F26721"/></linearGradient>
+    <linearGradient id="b" x1="60" y1="60" x2="248" y2="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F26721"/><stop offset="1" stop-color="#F5861F"/></linearGradient>
+    <linearGradient id="c" x1="1" y1="420" x2="248" y2="615" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F05A22"/><stop offset="1" stop-color="#F5821F"/></linearGradient>
+    <linearGradient id="d" x1="1" y1="260" x2="120" y2="615" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EA3423"/><stop offset="1" stop-color="#F05A22"/></linearGradient>
+    <linearGradient id="e" x1="378" y1="0" x2="620" y2="242" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F5861F"/><stop offset="1" stop-color="#F26721"/></linearGradient>
+    <linearGradient id="f" x1="420" y1="40" x2="620" y2="242" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EA3423"/><stop offset="1" stop-color="#F05A22"/></linearGradient>
+    <linearGradient id="g" x1="378" y1="355" x2="622" y2="615" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F26721"/><stop offset="1" stop-color="#F5861F"/></linearGradient>
+    <linearGradient id="h" x1="378" y1="355" x2="560" y2="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EA3423"/><stop offset="1" stop-color="#F05A22"/></linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M2 0h246v375z"/>
+  <path fill="url(#b)" d="M2 0l246 212v163z"/>
+  <path fill="url(#c)" d="M1 237l247 378H1z"/>
+  <path fill="url(#d)" d="M1 237l119 378H1z"/>
+  <path fill="url(#e)" d="M378 0h242v242H378z"/>
+  <path fill="url(#f)" d="M378 242A242 242 0 0 1 620 0v242z"/>
+  <path fill="url(#g)" d="M378 355h244v260H378z"/>
+  <path fill="url(#h)" d="M378 355h244A244 260 0 0 1 378 615z"/>
+</svg>

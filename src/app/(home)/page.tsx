@@ -1,27 +1,11 @@
-import {
-  AimSection,
-  FAQ,
-  Featured,
-  GlobalReach,
-  HeroSection,
-  IntroSection,
-  QualitySection,
-  SolutionsSection,
-  WellnessSection,
-} from '@/components';
+import type { Metadata } from 'next';
+import Landing from '@/versions/Landing';
 
-export default function Home() {
-  return (
-    <main>
-      <HeroSection />
-      <Featured />
-      <AimSection />
-      <SolutionsSection />
-      <QualitySection />
-      <WellnessSection />
-      <IntroSection />
-      <GlobalReach />
-      <FAQ />
-    </main>
-  );
+export const metadata: Metadata = {
+  title: { absolute: 'NHG Pharma | Five website directions' },
+  description: 'Explore five premium design directions for the NHG Pharma website.',
+};
+
+export default function HomePage() {
+  return <Landing />;
 }

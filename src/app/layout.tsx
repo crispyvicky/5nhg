@@ -1,26 +1,23 @@
 import Layout from '@/components/Layout';
-import './globals.css';
+import { fontVariables } from '@/brand/fonts';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'NHG Pharma | New Horizon Global Pharma',
+  title: {
+    default: 'NHG Pharma | New Horizon Global Pharma',
+    template: '%s | NHG Pharma',
+  },
   description:
-    'Global pharmaceutical sourcing and supply across APIs, intermediates, and pellets.',
+    'Global pharmaceutical sourcing and supply across APIs, intermediates, and pellets. An HRV Company.',
+  icons: { icon: '/brand/mark.svg' },
+  themeColor: '#0B1830',
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={fontVariables} suppressHydrationWarning>
       <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('nhg-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}})();`,
-          }}
-        />
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
       <body>
         <Layout>{children}</Layout>

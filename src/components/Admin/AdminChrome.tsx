@@ -2,6 +2,7 @@
 
 import { signOut, useSession } from 'next-auth/react';
 import { usePathname } from 'next/navigation';
+import LogoMark from '@/components/Brand/LogoMark';
 import {
   AdminRoot,
   AdminShell,
@@ -31,6 +32,7 @@ export default function AdminChrome({
       <AdminShell>
         <Sidebar>
           <Brand>
+            <LogoMark size={30} style={{ marginBottom: '0.75rem' }} />
             <strong>NHG Admin</strong>
             <span>{data?.user?.email || 'Signed in'}</span>
           </Brand>
@@ -44,7 +46,7 @@ export default function AdminChrome({
             >
               Blogs
             </NavLink>
-            <NavLink href="/blog" $active={false}>
+            <NavLink href="/v1/blog" $active={false}>
               View live blog
             </NavLink>
             <NavLink href="/" $active={false}>

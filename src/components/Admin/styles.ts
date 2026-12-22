@@ -6,9 +6,9 @@ import { styled } from 'styled-components';
 export const AdminRoot = styled.div`
   min-height: 100vh;
   background:
-    radial-gradient(circle at 10% 0%, rgba(72, 214, 76, 0.12), transparent 35%),
-    #0b0d0c;
-  color: #f4f7f4;
+    radial-gradient(circle at 10% 0%, rgba(245, 130, 31, 0.12), transparent 35%),
+    #0B1220;
+  color: #F7F8FB;
 `;
 
 export const AdminShell = styled.div`
@@ -23,7 +23,7 @@ export const AdminShell = styled.div`
 
 export const Sidebar = styled.aside`
   border-right: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(12, 16, 14, 0.92);
+  background: rgba(12, 18, 32, 0.92);
   padding: 1.5rem 1rem;
   display: flex;
   flex-direction: column;
@@ -45,7 +45,7 @@ export const Brand = styled.div`
   }
 
   span {
-    color: rgba(244, 247, 244, 0.55);
+    color: rgba(247, 248, 251, 0.55);
     font-size: 0.78rem;
   }
 `;
@@ -59,14 +59,14 @@ export const NavList = styled.nav`
 export const NavLink = styled(Link)<{ $active?: boolean }>`
   padding: 0.75rem 0.85rem;
   border-radius: 0.75rem;
-  color: ${({ $active }) => ($active ? '#07100c' : 'rgba(244,247,244,0.78)')};
-  background: ${({ $active }) => ($active ? '#48d64c' : 'transparent')};
+  color: ${({ $active }) => ($active ? '#0B1830' : 'rgba(247,248,251,0.78)')};
+  background: ${({ $active }) => ($active ? '#F5821F' : 'transparent')};
   font-weight: 600;
   transition: background 0.2s ease;
 
   &:hover {
     background: ${({ $active }) =>
-      $active ? '#48d64c' : 'rgba(72, 214, 76, 0.12)'};
+      $active ? '#F5821F' : 'rgba(245, 130, 31, 0.12)'};
   }
 `;
 
@@ -91,7 +91,7 @@ export const PageTitle = styled.h1`
 
 export const Card = styled.section`
   border: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(18, 22, 20, 0.92);
+  background: rgba(18, 27, 46, 0.92);
   border-radius: 1.15rem;
   padding: 1.25rem;
 `;
@@ -113,13 +113,13 @@ export const StatCard = styled.div`
   padding: 1.1rem 1.2rem;
   background: linear-gradient(
     145deg,
-    rgba(72, 214, 76, 0.12),
-    rgba(18, 22, 20, 0.9)
+    rgba(245, 130, 31, 0.12),
+    rgba(18, 27, 46, 0.9)
   );
 
   span {
     display: block;
-    color: rgba(244, 247, 244, 0.6);
+    color: rgba(247, 248, 251, 0.6);
     font-size: 0.82rem;
     margin-bottom: 0.45rem;
   }
@@ -150,7 +150,7 @@ export const Button = styled.button<{ $variant?: 'primary' | 'ghost' | 'danger' 
       ? 'transparent'
       : $variant === 'danger'
         ? 'rgba(255,90,90,0.12)'
-        : '#2b892e'};
+        : '#C2410C'};
   color: ${({ $variant }) =>
     $variant === 'danger' ? '#ffb4b4' : '#fff'};
   font-weight: 600;
@@ -168,7 +168,7 @@ export const ButtonLink = styled(Link)<{ $variant?: 'primary' | 'ghost' }>`
     ${({ $variant }) =>
       $variant === 'ghost' ? 'rgba(255,255,255,0.14)' : 'transparent'};
   background: ${({ $variant }) =>
-    $variant === 'ghost' ? 'transparent' : '#2b892e'};
+    $variant === 'ghost' ? 'transparent' : '#C2410C'};
   color: #fff;
   font-weight: 600;
 `;
@@ -186,7 +186,7 @@ export const Table = styled.table`
   }
 
   th {
-    color: rgba(244, 247, 244, 0.55);
+    color: rgba(247, 248, 251, 0.55);
     font-size: 0.78rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -207,8 +207,8 @@ export const Badge = styled.span<{ $tone?: 'green' | 'muted' }>`
   letter-spacing: 0.06em;
   text-transform: uppercase;
   background: ${({ $tone }) =>
-    $tone === 'green' ? 'rgba(72,214,76,0.18)' : 'rgba(255,255,255,0.08)'};
-  color: ${({ $tone }) => ($tone === 'green' ? '#48d64c' : '#c9d0c9')};
+    $tone === 'green' ? 'rgba(245,130,31,0.18)' : 'rgba(255,255,255,0.08)'};
+  color: ${({ $tone }) => ($tone === 'green' ? '#F5821F' : '#C9D0DC')};
 `;
 
 export const FormGrid = styled.div`
@@ -219,7 +219,7 @@ export const FormGrid = styled.div`
 export const Field = styled.label`
   display: grid;
   gap: 0.4rem;
-  color: rgba(244, 247, 244, 0.72);
+  color: rgba(247, 248, 251, 0.72);
   font-size: 0.88rem;
 
   input,
@@ -228,7 +228,7 @@ export const Field = styled.label`
     width: 100%;
     border-radius: 0.8rem;
     border: 1px solid rgba(255, 255, 255, 0.12);
-    background: rgba(7, 10, 9, 0.7);
+    background: rgba(6, 10, 20, 0.7);
     color: #fff;
     padding: 0.85rem 1rem;
     font: inherit;
@@ -255,7 +255,7 @@ export const CoverPreview = styled.div`
   border-radius: 1rem;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  background: #121614;
+  background: #121B2E;
 
   img {
     width: 100%;
@@ -270,8 +270,8 @@ export const LoginWrap = styled.div`
   place-items: center;
   padding: 1.5rem;
   background:
-    radial-gradient(circle at 80% 10%, rgba(72, 214, 76, 0.18), transparent 30%),
-    #0b0d0c;
+    radial-gradient(circle at 80% 10%, rgba(245, 130, 31, 0.18), transparent 30%),
+    #0B1220;
 `;
 
 export const LoginCard = styled.form`
@@ -279,7 +279,7 @@ export const LoginCard = styled.form`
   padding: 1.75rem;
   border-radius: 1.25rem;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(16, 20, 18, 0.96);
+  background: rgba(16, 24, 40, 0.96);
   display: grid;
   gap: 1rem;
 
@@ -289,7 +289,7 @@ export const LoginCard = styled.form`
   }
 
   p {
-    color: rgba(244, 247, 244, 0.6);
+    color: rgba(247, 248, 251, 0.6);
     margin-top: -0.35rem;
   }
 `;
@@ -303,7 +303,7 @@ export const EditorShell = styled.div`
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 1rem;
   overflow: hidden;
-  background: rgba(7, 10, 9, 0.65);
+  background: rgba(6, 10, 20, 0.65);
 `;
 
 export const Toolbar = styled.div`
@@ -312,14 +312,14 @@ export const Toolbar = styled.div`
   gap: 0.55rem;
   padding: 0.75rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(18, 22, 20, 0.95);
+  background: rgba(18, 27, 46, 0.95);
 
   label {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
     font-size: 0.78rem;
-    color: rgba(244, 247, 244, 0.7);
+    color: rgba(247, 248, 251, 0.7);
 
     input[type='color'] {
       width: 1.8rem;
@@ -346,9 +346,9 @@ export const ToolbarGroup = styled.div`
 export const ToolbarButton = styled.button<{ $active?: boolean }>`
   border: 1px solid
     ${({ $active }) =>
-      $active ? 'rgba(72,214,76,0.55)' : 'rgba(255,255,255,0.1)'};
+      $active ? 'rgba(245,130,31,0.55)' : 'rgba(255,255,255,0.1)'};
   background: ${({ $active }) =>
-    $active ? 'rgba(72,214,76,0.18)' : 'rgba(255,255,255,0.03)'};
+    $active ? 'rgba(245,130,31,0.18)' : 'rgba(255,255,255,0.03)'};
   color: #fff;
   border-radius: 0.55rem;
   padding: 0.4rem 0.55rem;
@@ -366,7 +366,7 @@ export const EditorBody = styled.div`
   }
 
   .nhg-editor p.is-editor-empty:first-child::before {
-    color: rgba(244, 247, 244, 0.35);
+    color: rgba(247, 248, 251, 0.35);
     content: attr(data-placeholder);
     float: left;
     height: 0;
@@ -397,15 +397,15 @@ export const EditorBody = styled.div`
   }
 
   .nhg-editor a {
-    color: #48d64c;
+    color: #F5821F;
     text-decoration: underline;
   }
 
   .nhg-editor blockquote {
-    border-left: 3px solid #48d64c;
+    border-left: 3px solid #F5821F;
     margin: 0.8rem 0;
     padding-left: 0.9rem;
-    color: rgba(244, 247, 244, 0.75);
+    color: rgba(247, 248, 251, 0.75);
   }
 `;
 
