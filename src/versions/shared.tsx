@@ -32,7 +32,7 @@ export function Photo({
       sizes={sizes}
       priority={priority}
       placeholder="blur"
-      quality={82}
+      quality={90}
       className={className}
       style={{ objectFit: 'cover', ...style }}
     />

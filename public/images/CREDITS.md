@@ -12,12 +12,12 @@ All other images in `public/images` are original artwork made for this project.
 | `v1/home-people.jpg` | 1743872384305-e4ab94e6ca5e | [@maltasaaa](https://unsplash.com/@maltasaaa) |
 | `v1/about-hero.jpg` | 1763890869725-83a0af1d0b8a | [@austin_7792](https://unsplash.com/@austin_7792) |
 | `v1/about-story.jpg` | 1760307837671-63ee641f9f1c | [@cameraobscura2000](https://unsplash.com/@cameraobscura2000) |
-| `v1/products-hero.jpg` | 1588718889344-f7bd7a565d20 | [@jamesyarema](https://unsplash.com/@jamesyarema) |
+| `v1/products-hero.jpg` | 1654939376474-c5ea40080488 | [@dtrinksrph](https://unsplash.com/@dtrinksrph) |
 | `v1/products-api.jpg` | 1704650311140-aba27da8623d | [@alexsaks](https://unsplash.com/@alexsaks) |
 | `v1/products-intermediates.jpg` | 1657270081105-d6a924b9ddab | [@scentspiracy](https://unsplash.com/@scentspiracy) |
 | `v1/products-pellets.jpg` | 1664956617273-c53cd7e5bb50 | [@supliful](https://unsplash.com/@supliful) |
 | `v1/capabilities-hero.jpg` | 1551884170-09fb70a3a2ed | [@mio6556](https://unsplash.com/@mio6556) |
-| `v1/capabilities-side.jpg` | 1757578097654-fdae0f7cf008 | [@video_production_sulyok](https://unsplash.com/@video_production_sulyok) |
+| `v1/capabilities-side.jpg` | 1745420052704-f70b1d30c8b7 | [@miinrad](https://unsplash.com/@miinrad) |
 | `v1/contact-hero.jpg` | 1761115715567-4af4db5dae2a | [@xnmw](https://unsplash.com/@xnmw) |
 | `v2/about-hero.jpg` | 1579154204845-5d7f8d4dc785 | [@nci](https://unsplash.com/@nci) |
 | `v3/home-network.jpg` | 1769837496184-32831581c55a | [@albertstoynov](https://unsplash.com/@albertstoynov) |

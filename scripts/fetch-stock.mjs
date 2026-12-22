@@ -7,7 +7,7 @@ const only = process.argv[2];
 
 for (const [file, id] of picks) {
   if (only && !file.includes(only)) continue;
-  const url = `https://images.unsplash.com/photo-${id}?w=2400&q=80&fm=jpg&fit=max`;
+  const url = `https://images.unsplash.com/photo-${id}?w=3840&q=85&fm=jpg&fit=max`;
   const res = await fetch(url);
   if (!res.ok) {
     console.error(`FAIL ${file} ${res.status}`);
