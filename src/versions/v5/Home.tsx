@@ -382,7 +382,7 @@ const HeroBox = styled.section`
 
   .title {
     ${grotesk};
-    font-size: clamp(3.8rem, 10.5vw, 11.5rem);
+    font-size: clamp(3rem, 8.4vw, 9.2rem);
     line-height: 0.86;
   }
 

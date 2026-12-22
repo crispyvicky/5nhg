@@ -192,7 +192,7 @@ const Resp = styled.div`
 
   .title {
     ${grotesk};
-    font-size: clamp(2.4rem, 5.6vw, 5.6rem);
+    font-size: clamp(2.2rem, 4.8vw, 4.8rem);
     max-width: 18ch;
   }
 

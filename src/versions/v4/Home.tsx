@@ -168,7 +168,7 @@ export default function Home() {
         </Wrap>
       </Sec>
 
-      <Sec aria-labelledby="v4-quality">
+      <Sec aria-labelledby="v4-quality" style={{ overflowX: 'clip' }}>
         <Wrap>
           <Head>
             <Count n={2} of={4} label={quality.eyebrow} />
@@ -535,13 +535,13 @@ const Sec = styled.section`
 
 const Head = styled.header`
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   margin-bottom: 2.5rem;
 
   h2 {
     ${grotesk};
-    font-size: clamp(2.8rem, 8vw, 8.4rem);
+    font-size: clamp(2.2rem, 8vw, 8.4rem);
   }
 
   p {
@@ -671,7 +671,7 @@ const Quality = styled.div`
 
     li {
       display: grid;
-      grid-template-columns: auto 1fr auto;
+      grid-template-columns: auto minmax(0, 1fr) auto;
       gap: 0.5rem 1rem;
       align-items: start;
       padding: 1.5rem;
@@ -696,7 +696,7 @@ const Quality = styled.div`
   }
 
   @media (max-width: 900px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
 
     .ph {
       min-height: 22rem;
@@ -741,7 +741,7 @@ const Partner = styled.div`
   }
 
   @media (max-width: 900px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 `;
 
@@ -766,6 +766,8 @@ const Offices = styled.ul`
 
   .top {
     display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
     justify-content: space-between;
     align-items: baseline;
   }
@@ -784,7 +786,7 @@ const Offices = styled.ul`
   }
 
   @media (max-width: 900px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
 
     li + li {
       border-left: 0;

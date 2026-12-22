@@ -94,7 +94,7 @@ const Hero = styled.header`
 
   .title {
     ${grotesk};
-    font-size: clamp(3.6rem, 10vw, 10.5rem);
+    font-size: clamp(2.9rem, 8vw, 8.4rem);
     line-height: 0.88;
   }
 

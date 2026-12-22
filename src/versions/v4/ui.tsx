@@ -43,6 +43,7 @@ export const grotesk = css`
   text-transform: uppercase;
   letter-spacing: -0.035em;
   line-height: 0.84;
+  overflow-wrap: anywhere;
 `;
 
 export const italic = css`

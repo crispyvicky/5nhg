@@ -33,20 +33,22 @@ export const V5Global = createGlobalStyle`
   }
 `;
 
-/** Condensed grotesk display, kept in sentence case. */
+/** Grotesk display at its natural width, kept in sentence case. */
 export const grotesk = css`
   font-family: var(--font-grotesk), system-ui, sans-serif;
-  font-stretch: 75%;
-  font-variation-settings: 'wdth' 75, 'opsz' 96;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 0.92;
+  font-stretch: 100%;
+  font-variation-settings: 'wdth' 100, 'opsz' 96;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 0.95;
 `;
 
+/** Small label type; Inter Tight so the page stays on two families. */
 export const mono = css`
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 `;
 
@@ -96,7 +98,7 @@ export const Label = styled.p<{ $on?: 'lilac' | 'mint' | 'paper' | 'ink' }>`
 
 export const Display = styled.h2`
   ${grotesk};
-  font-size: clamp(2.8rem, 7vw, 7rem);
+  font-size: clamp(2.4rem, 5.6vw, 5.6rem);
 `;
 
 /** Highlighter swash behind a word. */

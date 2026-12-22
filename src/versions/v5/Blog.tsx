@@ -207,7 +207,7 @@ const Article = styled.article`
 
   .title {
     ${grotesk};
-    font-size: clamp(3rem, 7vw, 6.6rem);
+    font-size: clamp(2.5rem, 5.6vw, 5.4rem);
   }
 
   .meta {

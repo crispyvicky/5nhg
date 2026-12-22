@@ -266,7 +266,7 @@ const Mission = styled.div`
 
   .title {
     ${grotesk};
-    font-size: clamp(2.6rem, 6.5vw, 6.6rem);
+    font-size: clamp(2.3rem, 5.4vw, 5.4rem);
     max-width: 16ch;
   }
 

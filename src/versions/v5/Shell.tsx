@@ -428,7 +428,7 @@ const Foot = styled.footer`
 
   h2 {
     ${grotesk};
-    font-size: clamp(3.4rem, 10vw, 10rem);
+    font-size: clamp(2.8rem, 8vw, 8rem);
 
     span {
       color: ${t.lilac};
