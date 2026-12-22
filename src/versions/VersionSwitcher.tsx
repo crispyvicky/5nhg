@@ -8,14 +8,14 @@ import { finePointer, gsap, reducedMotion, useGSAP } from '@/motion/gsap';
 import { versions, type VersionId } from './meta';
 
 /**
- * Floating dock to jump between the five designs while keeping the current
- * sub-page. Keys 1-5 switch versions when focus is not in a form field.
+ * Floating dock to jump between the designs while keeping the current
+ * sub-page. Number keys switch versions when focus is not in a form field.
  */
 export default function VersionSwitcher({ current }: { current: VersionId }) {
   const pathname = usePathname();
   const router = useRouter();
   const dock = useRef<HTMLElement>(null);
-  const sub = pathname.replace(/^\/v[1-5]/, '');
+  const sub = pathname.replace(/^\/v[1-9]/, '');
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -23,7 +23,7 @@ export default function VersionSwitcher({ current }: { current: VersionId }) {
       const t = e.target as HTMLElement | null;
       if (t && (t.closest('input, textarea, select, [contenteditable="true"]') || t.isContentEditable)) return;
       const n = Number(e.key);
-      if (n >= 1 && n <= 5) {
+      if (n >= 1 && n <= versions.length) {
         const id = `v${n}`;
         if (id !== current) router.push(`/${id}${sub}`);
       }

@@ -3,9 +3,11 @@ import {
   Archivo,
   Bricolage_Grotesque,
   Instrument_Serif,
+  Inter,
   Inter_Tight,
   JetBrains_Mono,
   Saira,
+  Space_Grotesk,
 } from 'next/font/google';
 
 export const fontSans = Inter_Tight({
@@ -78,8 +80,26 @@ export const fontGrotesk = Bricolage_Grotesque({
   fallback: ['system-ui', 'sans-serif'],
 });
 
+export const fontSpace = Space_Grotesk({
+  subsets: ['latin'],
+  variable: '--font-space',
+  display: 'swap',
+  preload: false,
+  fallback: ['system-ui', 'sans-serif'],
+});
+
+export const fontInter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  display: 'swap',
+  preload: false,
+  fallback: ['system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+});
+
 export const fontVariables = [
   fontSans.variable,
+  fontSpace.variable,
+  fontInter.variable,
   fontSerif.variable,
   fontDisplay.variable,
   fontMono.variable,

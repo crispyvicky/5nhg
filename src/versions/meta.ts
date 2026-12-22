@@ -1,4 +1,4 @@
-export const versionIds = ['v1', 'v2', 'v3', 'v4', 'v5'] as const;
+export const versionIds = ['v1', 'v2', 'v3', 'v4', 'v5', 'v6'] as const;
 export type VersionId = (typeof versionIds)[number];
 
 export type VersionMeta = {
@@ -11,6 +11,8 @@ export type VersionMeta = {
   bg: string;
   fg: string;
   accent: string;
+  /** Darker accent for small text on `bg` when `accent` falls below 4.5:1. */
+  ink?: string;
 };
 
 export const versions: VersionMeta[] = [
@@ -56,6 +58,7 @@ export const versions: VersionMeta[] = [
     bg: '#E8E6E1',
     fg: '#111111',
     accent: '#F05A22',
+    ink: '#A9380D',
   },
   {
     id: 'v5',
@@ -67,6 +70,18 @@ export const versions: VersionMeta[] = [
     bg: '#F6F3EE',
     fg: '#0F0F12',
     accent: '#5B3FD6',
+  },
+  {
+    id: 'v6',
+    number: '06',
+    name: 'Clinical',
+    tagline: 'Alabaster, obsidian, solar orange',
+    description:
+      'Clinical spatial minimalism: a glass pill nav with Cmd+K CAS search, a 3D crystal lattice hero, bento telemetry, a filterable molecule explorer and a dark supply-node map.',
+    bg: '#F8FAFC',
+    fg: '#0B0F17',
+    accent: '#FF5A1F',
+    ink: '#C2410C',
   },
 ];
 

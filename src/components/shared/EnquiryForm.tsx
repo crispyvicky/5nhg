@@ -11,7 +11,17 @@ type Errors = Partial<Record<'name' | 'email' | 'message', string>>;
  * pre-filled message. Versions style it through descendant selectors:
  * `[data-field]`, `label`, `input`, `select`, `textarea`, `[data-error]`, `button`.
  */
-export default function EnquiryForm({ className, submitLabel = 'Send enquiry' }: { className?: string; submitLabel?: string }) {
+export default function EnquiryForm({
+  className,
+  submitLabel = 'Send enquiry',
+  defaultInterest = contact.interests[0],
+  defaultMessage,
+}: {
+  className?: string;
+  submitLabel?: string;
+  defaultInterest?: string;
+  defaultMessage?: string;
+}) {
   const uid = useId().replace(/:/g, '');
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState('');
@@ -84,7 +94,7 @@ export default function EnquiryForm({ className, submitLabel = 'Send enquiry' }:
       )}
       <div data-field>
         <label htmlFor={`${uid}-interest`}>I am looking for</label>
-        <select id={`${uid}-interest`} name="interest" defaultValue={contact.interests[0]}>
+        <select id={`${uid}-interest`} name="interest" defaultValue={defaultInterest}>
           {contact.interests.map((i) => (
             <option key={i}>{i}</option>
           ))}
@@ -97,6 +107,7 @@ export default function EnquiryForm({ className, submitLabel = 'Send enquiry' }:
           id={`${uid}-message`}
           name="message"
           rows={5}
+          defaultValue={defaultMessage}
           required
           aria-invalid={!!errors.message}
           aria-describedby={[describe('message'), `${uid}-message-hint`].filter(Boolean).join(' ')}

@@ -51,10 +51,10 @@ export const offices = [
 
 export const footer = {
   ctaEyebrow: 'Next step',
-  ctaTitle: 'Let’s build your supply relationship.',
+  ctaTitle: 'Trust with no bottlenecks.',
   ctaBody:
-    'Tell us what molecule, intermediate, or pellet format you need. Our teams across Dubai, the US, and Europe will guide the path forward.',
-  ctaButton: 'Talk to our team',
+    'Tell us the molecule and the market. Our regulatory team will come back with the filing route, coordinated from Dubai, the US, and Europe.',
+  ctaButton: 'Talk to our regulatory team',
   blurb:
     'New Horizon Global Pharma connects trusted pharmaceutical innovation with healthcare markets around the world.',
   portfolio: [
@@ -64,8 +64,25 @@ export const footer = {
     { label: 'Custom sourcing', path: 'contact' },
   ],
   marquee: ['APIs', 'Intermediates', 'Pellets', 'Global sourcing', 'Quality first'],
-  copyright: `© ${new Date().getFullYear()} New Horizon Global Pharma. An HRV Company.`,
-  strap: 'Quality-led sourcing across three continents',
+  copyright: `© ${new Date().getFullYear()} New Horizon Global Pharma. An HRV Global LifeSciences company.`,
+  strap: 'Hora · Rigor · Veritas',
+};
+
+export const group = {
+  eyebrow: 'The HRV group',
+  title: 'One accountable group.',
+  body: 'Licensed where our customers are: India, Germany, the Netherlands, the USA, the UAE and Mexico.',
+  countries: ['India', 'Germany', 'Netherlands', 'USA', 'UAE', 'Mexico'],
+  companies: [
+    { name: 'HRV Pharma', body: 'APIs and finished dose, from Hyderabad to global markets.', current: false },
+    {
+      name: 'NHG Pharma',
+      body: 'APIs, intermediates and pellets for international buyers, coordinated from Dubai, New Jersey and Vilnius.',
+      current: true,
+    },
+    { name: 'Phatebo GmbH', body: 'Licensed in Germany, ready for Europe.', current: false },
+  ],
+  motto: 'Hora · Rigor · Veritas',
 };
 
 export const versionHref = (version: string, path = '') =>

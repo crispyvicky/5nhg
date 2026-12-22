@@ -143,7 +143,7 @@ export const GlobalStyles = createGlobalStyle`
     padding: 0.85rem 1.2rem;
     border-radius: 999px;
     background: #F05A22;
-    color: #fff;
+    color: #111;
     font-weight: 600;
     transform: translateY(-200%);
     transition: transform 0.25s ease;

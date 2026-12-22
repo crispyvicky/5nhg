@@ -62,11 +62,11 @@ export default function Landing() {
             NHG Pharma · New Horizon Global Pharma
           </p>
           <SplitReveal as="h1" id="landing-title" trigger="load" delay={0.6} type="words">
-            One brand. <em>Five futures.</em>
+            One brand. <em>Six futures.</em>
           </SplitReveal>
           <p data-fade className="lede">
-            Five complete, premium directions for the NHG Pharma website — each with every page, the new brand colours and
-            its own motion language. Choose one to explore, then switch at any time with the dock or the keys 1–5.
+            Six complete, premium directions for the NHG Pharma website — each with every page, the new brand colours and
+            its own motion language. Choose one to explore, then switch at any time with the dock or the keys 1–6.
           </p>
           <a data-fade href="#versions" className="cue">
             Explore the versions <span aria-hidden="true">↓</span>
@@ -76,7 +76,7 @@ export default function Landing() {
 
       <Versions id="versions" aria-labelledby="versions-title">
         <header>
-          <span data-mono>05 directions</span>
+          <span data-mono>{String(versions.length).padStart(2, '0')} directions</span>
           <SplitReveal as="h2" id="versions-title">
             Pick a direction.
           </SplitReveal>
@@ -85,7 +85,7 @@ export default function Landing() {
           {versions.map((v) => (
             <li key={v.id}>
               <Tilt max={5}>
-                <Card href={`/${v.id}`} style={{ '--bg': v.bg, '--fg': v.fg, '--ac': v.accent } as React.CSSProperties}>
+                <Card href={`/${v.id}`} style={{ '--bg': v.bg, '--fg': v.fg, '--ac': v.ink ?? v.accent } as React.CSSProperties}>
                   <Thumb>
                     <Image
                       src={images[v.id].homeHero.src}
@@ -249,7 +249,8 @@ const Versions = styled.section`
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1rem, 2vw, 1.75rem);
 
-    li:first-child {
+    li:first-child,
+    li:last-child:nth-child(even) {
       grid-column: 1 / -1;
     }
 

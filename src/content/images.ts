@@ -70,6 +70,20 @@ import v5CapHero from '../../public/images/v5/capabilities-hero.jpg';
 import v5CapSide from '../../public/images/v5/capabilities-side.jpg';
 import v5ContactHero from '../../public/images/v5/contact-hero.jpg';
 
+import v6HomeHero from '../../public/images/v6/home-hero.jpg';
+import v6HomeNetwork from '../../public/images/v6/home-network.jpg';
+import v6HomeQuality from '../../public/images/v6/home-quality.jpg';
+import v6HomePeople from '../../public/images/v6/home-people.jpg';
+import v6AboutHero from '../../public/images/v6/about-hero.jpg';
+import v6AboutStory from '../../public/images/v6/about-story.jpg';
+import v6ProductsHero from '../../public/images/v6/products-hero.jpg';
+import v6ProductsApi from '../../public/images/v6/products-api.jpg';
+import v6ProductsInter from '../../public/images/v6/products-intermediates.jpg';
+import v6ProductsPellets from '../../public/images/v6/products-pellets.jpg';
+import v6CapHero from '../../public/images/v6/capabilities-hero.jpg';
+import v6CapSide from '../../public/images/v6/capabilities-side.jpg';
+import v6ContactHero from '../../public/images/v6/contact-hero.jpg';
+
 import landingHero from '../../public/images/landing/hero.jpg';
 
 export type Img = { src: StaticImageData; alt: string };
@@ -90,7 +104,7 @@ export type ImageSet = {
   contactHero: Img;
 };
 
-export const images: Record<'v1' | 'v2' | 'v3' | 'v4' | 'v5', ImageSet> = {
+export const images: Record<'v1' | 'v2' | 'v3' | 'v4' | 'v5' | 'v6', ImageSet> = {
   v1: {
     homeHero: { src: v1HomeHero, alt: 'Long timber-framed laboratory with rows of glassware on wooden benches' },
     homeNetwork: { src: v1HomeNetwork, alt: 'Aerial view of a distribution centre among farmland at golden hour' },
@@ -165,6 +179,21 @@ export const images: Record<'v1' | 'v2' | 'v3' | 'v4' | 'v5', ImageSet> = {
     capabilitiesHero: { src: v5CapHero, alt: 'Worker in a mint vest scanning a parcel in a bright warehouse' },
     capabilitiesSide: { src: v5CapSide, alt: 'Two colleagues smiling at a tablet beside a lilac wall' },
     contactHero: { src: v5ContactHero, alt: 'Curved mint sofa with lilac cushions and an orange side table' },
+  },
+  v6: {
+    homeHero: { src: v6HomeHero, alt: 'White industrial robot arm in a bright circular sample store' },
+    homeNetwork: { src: v6HomeNetwork, alt: 'Container ship under lit cranes at a terminal at night' },
+    homeQuality: { src: v6HomeQuality, alt: 'Automated chromatography autosampler with a ring of sample vials' },
+    homePeople: { src: v6HomePeople, alt: 'Two robot arms packing cartons on an automated conveyor' },
+    aboutHero: { src: v6AboutHero, alt: 'Bright process hall with stainless steel skids from above' },
+    aboutStory: { src: v6AboutStory, alt: 'Stainless steel tanks and filtration skid in a white room' },
+    productsHero: { src: v6ProductsHero, alt: 'Filled containers on a polished stainless steel turntable' },
+    apis: { src: v6ProductsApi, alt: 'Clear needle crystals against black' },
+    intermediates: { src: v6ProductsInter, alt: 'Brushed stainless steel process vessels' },
+    pellets: { src: v6ProductsPellets, alt: 'Field of white oval tablets' },
+    capabilitiesHero: { src: v6CapHero, alt: 'Row of polished steel vessels with insulated hoses in daylight' },
+    capabilitiesSide: { src: v6CapSide, alt: 'Automated analytical instrument with a touchscreen' },
+    contactHero: { src: v6ContactHero, alt: 'White glass facade against a pale sky' },
   },
 };
 

@@ -31,3 +31,16 @@ All other images in `public/images` are original artwork made for this project.
 | `v3/capabilities-hero.jpg` | 1513828418004-7aa1c7e5c824 | [@spacexuan](https://unsplash.com/@spacexuan) |
 | `v3/capabilities-side.jpg` | 1765218933298-dc55fdfb517a | [@b2btosee](https://unsplash.com/@b2btosee) |
 | `v3/contact-hero.jpg` | 1670689334799-cdc6777db8cc | [@mosdesign](https://unsplash.com/@mosdesign) |
+| `v6/home-hero.jpg` | 1655393001768-d946c97d6fd1 | [@mrnuclear](https://unsplash.com/@mrnuclear) |
+| `v6/home-network.jpg` | 1791101132244-ca3868301acb | [@amutiomi](https://unsplash.com/@amutiomi) |
+| `v6/home-quality.jpg` | 1562411053-1d8bdfe771c1 | [@chromatograph](https://unsplash.com/@chromatograph) |
+| `v6/home-people.jpg` | 1563968743333-044cef800494 | [@possessedphotography](https://unsplash.com/@possessedphotography) |
+| `v6/about-hero.jpg` | 1748002645678-7f9c04263315 | [@tecnic](https://unsplash.com/@tecnic) |
+| `v6/about-story.jpg` | 1623986854615-85baba27dfb6 | [@revolution_in_filtration](https://unsplash.com/@revolution_in_filtration) |
+| `v6/products-hero.jpg` | 1663059270712-2b183b24b251 | [@crystalweed](https://unsplash.com/@crystalweed) |
+| `v6/products-api.jpg` | 1546460523-8b07240daa29 | [@jasondeblooisphotography](https://unsplash.com/@jasondeblooisphotography) |
+| `v6/products-intermediates.jpg` | 1635553117829-d39816ba6cfa | [@fosterious](https://unsplash.com/@fosterious) |
+| `v6/products-pellets.jpg` | 1609720597021-1498d6216a55 | [@kdghantous](https://unsplash.com/@kdghantous) |
+| `v6/capabilities-hero.jpg` | 1614111218953-d5c60f62e3af | [@wagnersantosph](https://unsplash.com/@wagnersantosph) |
+| `v6/capabilities-side.jpg` | 1663365520163-cf0ef0afb744 | [@mezidi_zineb](https://unsplash.com/@mezidi_zineb) |
+| `v6/contact-hero.jpg` | 1479293581560-aee98bb24f7f | [@joelfilip](https://unsplash.com/@joelfilip) |

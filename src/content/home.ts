@@ -13,7 +13,7 @@ export const stats = [
   { value: 3, suffix: '', label: 'Global hubs', detail: 'Dubai · New Jersey · Vilnius' },
   { value: 3, suffix: '', label: 'Core categories', detail: 'APIs, intermediates, pellets' },
   { value: 40, suffix: '+', label: 'Markets reached', detail: 'Across five continents' },
-  { value: 100, suffix: '%', label: 'Quality focus', detail: 'Documented at every step' },
+  { value: 5, suffix: '', label: 'Regulators covered', detail: 'USFDA · EU GMP · WHO GMP · PMDA · CDSCO' },
 ];
 
 export type Category = {
@@ -85,25 +85,25 @@ export const values = [
 ];
 
 export const quality = {
-  eyebrow: 'Quality at every step',
-  title: 'Partnership at every turn.',
-  body: 'Our work bridges capable manufacturers and discerning healthcare businesses. Every relationship is built for clarity, consistency, and long-term value.',
-  note: 'From molecule to market, we move healthcare forward.',
+  eyebrow: 'The model',
+  title: 'We own the responsibility. Our partners own the reactors.',
+  body: 'Supply certainty without plant risk. No customer’s supply depends on a single building: key molecules are filed at two qualified sites, and buyers make one call for the full product chain instead of approaching twenty manufacturers.',
+  note: 'Excellence, without exception.',
   points: [
     {
-      title: 'Quality-led sourcing',
-      body: 'Capable manufacturing partners, clear specifications, and dependable documentation.',
+      title: 'IP-led',
+      body: 'Our asset is regulatory IP: filings, dossiers and know-how held in the group’s name, not plant capacity.',
       icon: 'shield' as LottieName,
     },
     {
-      title: 'Global perspective',
-      body: 'Teams in the UAE, United States, and Europe help us understand diverse market needs.',
-      icon: 'globe' as LottieName,
+      title: 'Dual-sited',
+      body: 'Key molecules are filed at two approved sites, so one plant’s problem never becomes a customer’s shortage.',
+      icon: 'route' as LottieName,
     },
     {
-      title: 'Responsive supply',
-      body: 'Practical coordination keeps communication clear from first enquiry to final delivery.',
-      icon: 'route' as LottieName,
+      title: 'Accountable',
+      body: 'We qualify every site, release every batch and stand behind it with customers and regulators.',
+      icon: 'research' as LottieName,
     },
   ],
 };
@@ -146,7 +146,11 @@ export const faq = {
     },
     {
       q: 'Can NHG Pharma support a custom sourcing request?',
-      a: 'Yes. Share your specification and target market with our team, and we will evaluate suitable, compliant sourcing options.',
+      a: 'Yes. Tell us the molecule and the market. Our regulatory team will come back with the filing route and a qualified source.',
+    },
+    {
+      q: 'How does NHG protect continuity of supply?',
+      a: 'As part of the HRV group, key molecules are filed at two qualified sites, so one plant’s problem never becomes a customer’s shortage.',
     },
     {
       q: 'How can I request product information or a quote?',
